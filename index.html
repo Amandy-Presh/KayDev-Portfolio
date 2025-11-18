@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KayDev - Professional Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- MOBILE MENU TOGGLE -->
+    <button class="mobile-toggle" onclick="toggleSidebar()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+    <div class="top-header">
+        <div class="container">
+            <p>Cookie Policy</p>
+            <p>Track</p>
+            <p>🌐 English</p>
+            <p><a href="#" class="nav-link" onclick="showPage('contact')" class="header-btn" id="contactBtn" style="font-size: 12PX; margin-top: -11px;" >
+     👤 My Account
+                </a></p>
+           
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <a href="index.html" class="logo"><i class="fas fa-code"></i>Kay<span>Dev</span></a>
+            
+            <div class="search-bar" style="margin-left: 100px; width: 70px;">
+                <input type="text" id="searchInput" placeholder="Search...">
+                <span class="search-icon"><i class="fas fa-search"></i></span>
+            </div>
+
+           <div class="header-actions">
+    <button class="header-btn" id="themeToggleBtn">
+        <i class="fas fa-moon"></i> Theme
+    </button>
+</div>
+
+                
+                <a href="your-resume.pdf" download class="header-link-btn" id="resumeBtn">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                
+                <a href="#" class="nav-link" onclick="showPage('contact')" class="header-btn" id="contactBtn">
+                    <i class="fas fa-paper-plane"></i> Hire Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h2 class="logo">KayDev</h2>
+            <p class="tagline">Full Stack Developer</p>
+        </div>
+        
+        <nav class="side-nav">
+            <a href="#" class="nav-link active" onclick="showPage('home')">
+                <span class="icon">🏠</span>
+                <span class="text">Home</span>
+            </a>
+            <a href="#" class="nav-link" onclick="showPage('about')">
+                <span class="icon">👨‍💻</span>
+                <span class="text">About Me</span>
+            </a>
+            <a href="#" class="nav-link" onclick="showPage('skills')">
+                <span class="icon">⚡</span>
+                <span class="text">Skills</span>
+            </a>
+            <a href="#" class="nav-link" onclick="showPage('projects')">
+                <span class="icon">💼</span>
+                <span class="text">Projects</span>
+            </a>
+            <a href="#" class="nav-link" onclick="showPage('experience')">
+                <span class="icon">🎯</span>
+                <span class="text">Experience</span>
+            </a>
+            <a href="#" class="nav-link" onclick="showPage('services')">
+                <span class="icon">🛠️</span>
+                <span class="text">Services</span>
+            </a>
+            <!-- <a href="#" class="nav-link" onclick="showPage('testimonials')">
+                <span class="icon">⭐</span>
+                <span class="text">Testimonials</span>
+            </a> -->
+            <a href="#" class="nav-link" onclick="showPage('contact')">
+                <span class="icon">📧</span>
+                <span class="text">Contact</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <div class="social-links">
+                <a href="https://github.com/Alaomacaleb" title="GitHub">⚡</a>
+                <a href="https://www.linkedin.com/posts/fredeg_this-weekend-history-met-innovation-at-one-activity-7389039856317874176-Jz6M?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACRto_MB_PR5M7kgPoyGiJsEUNzAaUq_vK0&utm_campaign=whatsapp" title="LinkedIn">💼</a>
+                <a href="#" title="Twitter">🐦</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content">
+
+        <!-- HOME PAGE -->
+        <section id="home" class="page active" style="margin-left: 20px;">
+            <div class="hero-content">
+                    <span class="hero-label">Welcome to my portfolio</span>
+           <div class="hero">
+                <div class="hero-text">
+               <h1>Crafting Digital Experiences That Drive Results</h1>
+                    <p>I'm a passionate web developer specializing in creating visually stunning, user-friendly websites that deliver exceptional results for businesses and individuals.</p>
+                 </div>
+                <!-- <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34"
+                    style="width:300px;border-radius:12px;"> -->
+            </div>
+
+</div>
+
+             </div>
+            
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="showPage('projects')">View My Work</button>
+                <button class="btn btn-secondary" onclick="showPage('contact')">Get In Touch</button>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <h3>5+</h3>
+                    <p>Years Experience</p>
+                </div>
+                <div class="stat-item">
+                    <h3>20+</h3>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-item">
+                    <h3>12+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+
+            <div class="featured-section">
+                <h2 class="section-title">What I Do Best</h2>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">🎨</div>
+                   <h1>Crafting Digital Experiences That Drive Results</h1>
+                    <p>I'm a passionate web developer specializing in creating visually stunning, user-friendly websites that deliver exceptional results for businesses and individuals.</p>
+                </div>
+                    <div class="service-card">
+                        <div class="service-icon">⚙️</div>
+                        <h3>Backend Development</h3>
+                        <p>Building robust APIs and server-side applications with Node.js, Python, C++ and databases.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Mobile Development</h3>
+                        <p>Developing cross-platform mobile apps with React Native and Flutter.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">☁️</div>
+                        <h3>Cloud Solutions</h3>
+                        <p>Deploying scalable applications on AWS, Azure, and Google Cloud Platform.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT PAGE -->
+        <section id="about" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">About Me</h1>
+                <p class="page-subtitle">Passionate developer with a love for creating impactful solutions</p>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Building Digital Products That Matter</h2>
+                    <p>Hello! I'm Caleb Ebube, a passionate full-stack developer based in Canada. I specialize in creating elegant solutions to complex problems through clean, maintainable code.</p>
+                    
+                    <p>My journey in tech began over 5 years ago, and since then, I've had the privilege of working with startups, agencies, and established companies. I've contributed to products used by millions of users and led development teams to deliver exceptional results.</p>
+                    
+                    <p>I believe in continuous learning and staying updated with the latest technologies. When I'm not coding, you'll find me contributing to open-source projects, writing technical articles, or mentoring aspiring developers.</p>
+
+                    <div class="about-info">
+                        <div class="info-item">
+                            <strong>🎓 Education:</strong> B.S. Computer Science, Nigeria University
+                        </div>
+                        <div class="info-item">
+                            <strong>📍 Location:</strong> Nigeria, CA (Open to Remote)
+                        </div>
+                        <div class="info-item">
+                            <strong>💼 Availability:</strong> Open for freelance projects
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="./image/Screenshot (343).png" alt="Profile">
+                </div>
+            </div>
+
+            <div class="interests-section">
+                <h2 class="section-title">Beyond Coding</h2>
+                <div class="interests-grid">
+                    <div class="interest-card">
+                        <span class="interest-emoji">📝</span>
+                        <h4>Technical Writing</h4>
+                        <p>Sharing knowledge through blog posts and tutorials</p>
+                    </div>
+                    <div class="interest-card">
+                        <span class="interest-emoji">🎮</span>
+                        <h4>Game Development</h4>
+                        <p>Creating indie games in my spare time</p>
+                    </div>
+                    <div class="interest-card">
+                        <span class="interest-emoji">🌟</span>
+                        <h4>Open Source</h4>
+                        <p>Contributing to community projects</p>
+                    </div>
+                    <div class="interest-card">
+                        <span class="interest-emoji">🎯</span>
+                        <h4>Mentorship</h4>
+                        <p>Helping junior developers grow</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS PAGE -->
+        <section id="skills" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">Skills & Technologies</h1>
+                <p class="page-subtitle">Tools and technologies I work with daily</p>
+            </div>
+
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>🎨 Frontend Development</h3>
+                    <div class="skill-item">
+                        <span>React.js / Next.js</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Vue.js / Nuxt.js</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>TypeScript / JavaScript</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>HTML5 / CSS3 / SASS</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 98%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>⚙️ Backend Development</h3>
+                    <div class="skill-item">
+                        <span>Node.js / Express</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 93%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Python / Django / Flask</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>PostgreSQL / MongoDB</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>REST APIs / GraphQL</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 92%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>☁️ DevOps & Cloud</h3>
+                    <div class="skill-item">
+                        <span>AWS / Azure / GCP</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 87%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Docker / Kubernetes</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>CI/CD Pipelines</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <span>Git / GitHub</span>
+                        <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>🛠️ Tools & Technologies</h3>
+                    <div class="tech-badges">
+                        <span class="tech-badge">Figma</span>
+                        <span class="tech-badge">VS Code</span>
+                        <span class="tech-badge">Postman</span>
+                        <span class="tech-badge">Webpack</span>
+                        <span class="tech-badge">Jest</span>
+                        <span class="tech-badge">Cypress</span>
+                        <span class="tech-badge">Jira</span>
+                        <span class="tech-badge">Firebase</span>
+                        <span class="tech-badge">Vercel</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS PAGE -->
+        <section id="projects" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">Featured Projects</h1>
+                <p class="page-subtitle">A collection of my recent development work</p>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card">
+                    <img src="./image/Screenshot (320).png" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Bootstrap</span>
+                            <span>PHP</span>
+                        </div>
+                        <h3>E-Commerce Dashboard</h3>
+                        <p>A comprehensive analytics dashboard for e-commerce platforms with real-time data visualization.</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a>
+                            <a href="#">Live Demo →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="./image/Screenshot (280) - Copy.png" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>React js</span>
+                            <span>JavaScript</span>
+                            <span>PHP</span>
+                        </div>
+                        <h3>POAP Proof Of Attendance</h3>
+                        <p>A mini App where users/students mint POAP or sign in Attendance at any event. <br> Its web 3 based</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a> 
+                            <a href="https://base-hackathon-z2in.vercel.app/">App Store →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="./image/project 1.jpg" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Vue.js</span>
+                            <span>Express</span>
+                            <span>C++</span>
+                        </div>
+                        <h3>Product Inventory System</h3>
+                        <p>Enterprise task management platform with team collaboration and project tracking features.</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a>
+                            <a href="https://cleanandfairnaturalbeauty.com/">Live Demo →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=800&h=500&fit=crop" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>C#</span>
+                            <span>C#</span>
+                        </div>
+                        <h3>AI Content Generator</h3>
+                        <p>Machine learning powered content generation tool for marketing and social media.</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a>
+                            <a href="#">Live Demo →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="./image/Screenshot (7).png" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>C++</span>
+                            <span>Tailwind</span>
+                        </div>
+                        <h3> Landing Page</h3>
+                        <p>Modern SaaS landing page with integrated payment processing and user authentication.</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a>
+                            <a href="#">Live Demo →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="./image/project 2.jpg" alt="Project">
+                    <div class="project-content">
+                        <div class="project-tags">
+                            <span>JavaScript</span>
+                            <span>C++</span>
+                            <span>C++</span>
+                        </div>
+                        <h3>Real-time Chat Platform</h3>
+                        <p>WebSocket-based chat application with file sharing and video call capabilities.</p>
+                        <div class="project-links">
+                            <a href="#">GitHub →</a>
+                            <a href="https://themewagon.github.io/mazer/#">Live Demo →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE PAGE -->
+        <section id="experience" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">Work Experience</h1>
+                <p class="page-subtitle">My professional journey and achievements</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022 - Present</span>
+                        <h3>Senior Full Stack Developer</h3>
+                        <h4>Tech Innovations Inc.</h4>
+                        <p>Leading a team of 5 developers in building scalable web applications. Implemented microservices architecture reducing deployment time by 60%. Mentored junior developers and established code review standards.</p>
+                        <div class="timeline-tags">
+                            <span>React</span>
+                            <span>C#</span>
+                            <span>PHP</span>
+                            <span>C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2020 - 2022</span>
+                        <h3>Full Stack Developer</h3>
+                        <h4>Digital Solutions Ltd.</h4>
+                        <p>Developed and maintained multiple client projects including e-commerce platforms and business management systems. Improved application performance by 40% through code optimization and caching strategies.</p>
+                        <div class="timeline-tags">
+                            <span>React.js</span>
+                            <span>C#</span>
+                            <span>C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019 - 2020</span>
+                        <h3>Frontend Developer</h3>
+                        <h4>Creative Agency Co.</h4>
+                        <p>Built responsive user interfaces for various client websites and web applications. Collaborated with designers to ensure pixel-perfect implementations and smooth user experiences.</p>
+                        <div class="timeline-tags">
+                            <span>JavaScript</span>
+                            <span>React</span>
+                            <span>C++</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2018 - 2019</span>
+                        <h3>Junior Web Developer</h3>
+                        <h4>StartUp Ventures</h4>
+                        <p>Started my professional journey developing features for the company's main product. Learned industry best practices and agile development methodologies.</p>
+                        <div class="timeline-tags">
+                            <span>HTML/CSS</span>
+                            <span>JavaScript</span>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="achievements-section">
+                <h2 class="section-title">Key Achievements</h2>
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🏆</div>
+                        <h4>Best Developer Award 2023</h4>
+                        <p>Recognized for exceptional performance and innovative solutions</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">🚀</div>
+                        <h4>10+ Successful Launches</h4>
+                        <p>Led development of 10+ production applications</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">💡</div>
+                        <h4>Open Source Contributor</h4>
+                        <p>Active contributor to popular open source projects</p>
+                    </div>
+                    <div class="achievement-card">
+                        <div class="achievement-icon">👥</div>
+                        <h4>Team Leadership</h4>
+                        <p>Successfully mentored 15+ junior developers</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES PAGE -->
+        <section id="services" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">Services I Offer</h1>
+                <p class="page-subtitle">Professional development services tailored to your needs</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">🌐</div>
+                        <h3>Web Application Development</h3>
+                    </div>
+                    <p>Full-stack web development using modern frameworks and best practices. From concept to deployment, I create scalable and maintainable applications.</p>
+                    <ul class="service-features">
+                        <li>✓ Responsive Design</li>
+                        <li>✓ API Development</li>
+                        <li>✓ Database Design</li>
+                        <li>✓ Performance Optimization</li>
+                    </ul>
+                    <div class="service-price">Starting at $5,000</div>
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">📱</div>
+                        <h3>Mobile App Development</h3>
+                    </div>
+                    <p>Cross-platform mobile applications that work seamlessly on iOS and Android. Native-like performance with a single codebase.</p>
+                    <ul class="service-features">
+                        <li>✓ React Native / Flutter</li>
+                        <li>✓ Push Notifications</li>
+                        <li>✓ Offline Functionality</li>
+                        <li>✓ App Store Deployment</li>
+                    </ul>
+                    
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">🔧</div>
+                        <h3>API Development & Integration</h3>
+                    </div>
+                    <p>RESTful and GraphQL APIs designed for scalability and performance. Integration with third-party services and payment gateways.</p>
+                    <ul class="service-features">
+                        <li>✓ RESTful APIs</li>
+                        <li>✓ GraphQL Services</li>
+                        <li>✓ Authentication & Security</li>
+                        <li>✓ Documentation</li>
+                    </ul>
+                  
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">☁️</div>
+                        <h3>Cloud Deployment & DevOps</h3>
+                    </div>
+                    <p>Cloud infrastructure setup and CI/CD pipeline implementation. Ensuring your applications run smoothly in production.</p>
+                    <ul class="service-features">
+                        <li>✓ AWS / Azure / GCP Setup</li>
+                        <li>✓ Docker Containerization</li>
+                        <li>✓ CI/CD Pipelines</li>
+                        <li>✓ Monitoring & Logging</li>
+                    </ul>
+                   
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">🎨</div>
+                        <h3>UI/UX Implementation</h3>
+                    </div>
+                    <p>Converting designs into pixel-perfect, interactive interfaces. Focus on user experience and accessibility standards.</p>
+                    <ul class="service-features">
+                        <li>✓ Figma to Code</li>
+                        <li>✓ Responsive Design</li>
+                        <li>✓ Animation & Interactions</li>
+                        <li>✓ Accessibility Compliance</li>
+                    </ul>
+                   
+                </div>
+
+                <div class="service-detail-card">
+                    <div class="service-header">
+                        <div class="service-icon-large">🔍</div>
+                        <h3>Code Review & Consulting</h3>
+                    </div>
+                    <p>Expert code review and technical consulting to improve your codebase quality and architecture decisions.</p>
+                    <ul class="service-features">
+                        <li>✓ Code Quality Analysis</li>
+                        <li>✓ Architecture Review</li>
+                        <li>✓ Performance Audit</li>
+                        <li>✓ Best Practices Guide</li>
+                    </ul>
+                   
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's discuss how I can help bring your ideas to life</p>
+                <button class="btn btn-primary" onclick="showPage('contact')">Get a Free Quote</button>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS PAGE -->
+        <!-- <section id="testimonials" class="page">
+            <div class="page-header">
+                <h1 class="page-title">Client Testimonials</h1>
+                <p class="page-subtitle">What clients say about working with me</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Alex is an exceptional developer who delivered our project ahead of schedule. His attention to detail and problem-solving skills are outstanding. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>John Anderson</h4>
+                            <p>CEO, TechStart Inc.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Working with Alex was a pleasure. He understood our requirements perfectly and delivered a solution that exceeded our expectations. Will definitely work together again!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>Sarah Williams</h4>
+                            <p>Product Manager, InnovateLab</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Professional, reliable, and highly skilled. Alex transformed our outdated system into a modern, efficient application. The results speak for themselves!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>CTO, DataFlow Systems</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Alex's expertise in full-stack development is impressive. He delivered a complex e-commerce platform that handles thousands of transactions daily without issues."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&>h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>Sarah Williams</h4>
+                            <p>Product Manager, InnovateLab</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Professional, reliable, and highly skilled. Alex transformed our outdated system into a modern, efficient application. The results speak for themselves!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>CTO, DataFlow Systems</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Alex's expertise in full-stack development is impressive. He delivered a complex e-commerce platform that handles thousands of transactions daily without issues."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>David Rodriguez</h4>
+                            <p>Founder, ShopEase</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Incredible work! Alex not only met all our technical requirements but also provided valuable insights that improved our product. A true professional."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>Emily Taylor</h4>
+                            <p>Director, Digital Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best developer I've worked with. Clear communication, timely delivery, and exceptional code quality. Our application runs flawlessly thanks to Alex!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop" alt="Client">
+                        <div>
+                            <h4>James Wilson</h4>
+                            <p>VP Engineering, CloudTech</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-banner">
+                <div class="stat-banner-item">
+                    <h3>98%</h3>
+                    <p>Client Satisfaction</p>
+                </div>
+                <div class="stat-banner-item">
+                    <h3>100+</h3>
+                    <p>Projects Delivered</p>
+                </div>
+                <div class="stat-banner-item">
+                    <h3>50+</h3>
+                    <p>5-Star Reviews</p>
+                </div>
+                <div class="stat-banner-item">
+                    <h3>24h</h3>
+                    <p>Average Response Time</p>
+                </div>
+            </div>
+        </section> -->
+
+        <!-- CONTACT PAGE -->
+        <section id="contact" class="page" style="margin-left: 20px;">
+            <div class="page-header">
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-subtitle">Let's discuss your next project</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Let's Work Together</h2>
+                    <p>I'm always interested in hearing about new projects and opportunities. Whether you have a question or just want to say hi, feel free to reach out!</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">📧</div>
+                            <div>
+                                <h4>Email</h4>
+                                <p><a href="mailto:alaomacaleb@yahoo.com">alaomacaleb@yahoo.com</a></p>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📱</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+45 50263659</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method" style="margin-top: 10px;">
+                            <div class="method-icon">  <i class="fas fa-whatsapp"></i></div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/2348106279397/?text=Hello%20KayDev">WhatsApp</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">📍</div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Denmark, CA</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="method-icon">🌐</div>
+                            <div>
+                                <h4>Social Media</h4>
+                                <div class="social-links-contact">
+                                    <a href="https://github.com/Alaomacaleb">GitHub</a>
+                                    <a href="https://www.linkedin.com/posts/fredeg_this-weekend-history-met-innovation-at-one-activity-7389039856317874176-Jz6M?utm_source=social_share_send&utm_medium=android_app&rcm=ACoAACRto_MB_PR5M7kgPoyGiJsEUNzAaUq_vK0&utm_campaign=whatsapp">LinkedIn</a>
+                                    <a href="#">Twitter</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="availability-badge">
+                        <div class="status-dot"></div>
+                        <span>Available for freelance work</span>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" onsubmit="handleContactSubmit(event)">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="john.doe@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+1 (555) 123-4567">
+                        </div>
+
+                        <div class="form-group">
+                            <label>Project Type</label>
+                            <select required>
+                                <option value="">Select a service</option>
+                                <option value="web">Web Application</option>
+                                <option value="mobile">Mobile App</option>
+                                <option value="api">API Development</option>
+                                <option value="cloud">Cloud Deployment</option>
+                                <option value="consulting">Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Project Budget</label>
+                            <select required>
+                                <option value="">Select budget range</option>
+                                <option value="small">$1,000 - $5,000</option>
+                                <option value="medium">$5,000 - $10,000</option>
+                                <option value="large">$10,000 - $25,000</option>
+                                <option value="enterprise">$25,000+</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
